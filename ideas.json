@@ -1,0 +1,31 @@
+[
+  {
+    "id": "0c59ba5e-f8d9-438b-b46c-ed6a38f62521",
+    "name": "Bannerlord Character Builder",
+    "description": "A comprehensive web application designed for Mount & Blade: Bannerlord players to optimize their character builds. Users will be able to select target skill levels and specific perks for various skills, then the application will dynamically calculate and display the minimum required attribute points and character level, along with any prerequisite skill or attribute requirements. It will feature an intuitive, interactive user interface with dropdown menus for skills, searchable perk lists with checkboxes, and a real-time character sheet reflecting current selections. New features include preset character builds (e.g., Archery Captain, Governor, Party Leader) with recommended stat distributions and key perks at each character level. Additionally, the application will provide tooltips describing efficient methods to level each skill quickly. The application will store comprehensive game data for accurate calculations and offer options to save and load character builds. The goal is to provide a powerful and easy-to-use tool for both new and experienced players to plan efficient and effective character progression in Bannerlord.",
+    "type": "app",
+    "tags": [
+      "game",
+      "character builder",
+      "Mount & Blade",
+      "Bannerlord",
+      "RPG",
+      "utility"
+    ],
+    "prompt": "A comprehensive web application for Mount & Blade: Bannerlord character optimization, now enhanced with preset character builds, level-by-level stat and perk guidance, and interactive tooltips offering quick skill-leveling strategies. Users can select target skill levels and perks, view dynamic calculations of required attributes and character level, and explore various build paths with detailed progression insights. The app features an intuitive UI with real-time character sheet updates and build saving."
+  },
+  {
+    "id": "4cb60002-f953-4940-93aa-9923e7804545",
+    "name": "Crocheted Cat Toys: Fish and Mice",
+    "description": "A line of handmade crocheted cat toys, specifically simple stuffed fish and mice, designed to be safe and engaging for cats. The project will involve using pet-safe yarn and stuffing, focusing on basic crochet techniques to create durable and appealing toys for pets.",
+    "type": "craft",
+    "tags": [
+      "crochet",
+      "cat toys",
+      "pets",
+      "amigurumi",
+      "handmade"
+    ],
+    "prompt": "Create patterns and instructions for crocheting a line of simple stuffed fish and mouse cat toys using pet-safe materials."
+  }
+]

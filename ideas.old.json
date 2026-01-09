@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Voice Project Logger",
+    "description": "An application that allows users to speak to their phone. The app will compile a transcript of the speech and generate a project idea from it. It should also be able to generate mockups with Lovable, or do some deep research for example project plans.",
+    "type": "app",
+    "tags": [
+      "voice assistant",
+      "project management",
+      "speech to text",
+      "idea management"
+    ]
+  },
+  {
+    "name": "Crochet Mouse Cat Toys",
+    "description": "A line of crochet mouse toys for my cat.",
+    "type": "craft",
+    "tags": [
+      "crochet",
+      "cat toys",
+      "craft",
+      "mouse"
+    ]
+  },
+  {
+    "name": "Bannerlord Character Builder",
+    "description": "A web application that allows Bannerlord players to plan and build their characters by assigning attribute and skill points, unlocking perks, and tracking the required character level.",
+    "type": "app",
+    "tags": [
+      "Bannerlord",
+      "character builder",
+      "game",
+      "web app"
+    ]
+  },
+  {
+    "name": "Bannerlord Workshop Recommender",
+    "description": "A tool that displays all cities and their attached towns in Bannerlord, and recommends optimal workshops for the player's economy.",
+    "type": "app",
+    "tags": [
+      "Bannerlord",
+      "Game Utility",
+      "Workshops",
+      "Economy"
+    ]
+  }
+]
